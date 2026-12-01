@@ -1,0 +1,16 @@
+./.git/objects/pack/pack-158c9c3563a4507f2bad6dd4bf4044d2b822e086.pack
+
+# Archivos temporales de Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]serSettings/
+.vs/
+.DS_Store
+*.csproj
+*.sln
+*.apk
+*.aab
